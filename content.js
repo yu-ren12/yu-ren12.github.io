@@ -48,7 +48,7 @@ const portfolio = {
       desc: "自学课程：Python 程序设计、数据库原理、概率论与数理统计、数据结构。专业课平均分 85+。",
     },
     {
-      when: "2024.03 — 2024.08",
+      when: "2026.06 — 至今",
       title: "Python 数据分析 · 系统课程（线上）",
       desc: "系统学习 Python 基础、爬虫、pandas 数据处理与 pyecharts 可视化，完成 6 个课后实战项目。",
     },
@@ -59,7 +59,7 @@ const portfolio = {
   experiences: [
     {
       title: "多平台商品价格监控与自动提醒",
-      meta: "个人项目 · 2024.06 — 2024.07",
+      meta: "个人项目 · 2026.07— 2024.08",
       stack: "Python · DrissionPage · XPath · 定时任务",
       points: [
         "用 DrissionPage 驱动浏览器绕过登录与动态渲染，抓取 3 个电商平台的商品价格与库存，单次采集 200+ 条。",
@@ -69,7 +69,7 @@ const portfolio = {
     },
     {
       title: "小红书笔记采集与页面还原",
-      meta: "课程实战 · 2024.05",
+      meta: "课程实战 · 2026.09",
       stack: "Python · requests · XPath",
       points: [
         "分析请求参数与分页规律，采集笔记标题、作者、点赞数与图片链接，共 300+ 条。",
@@ -79,7 +79,7 @@ const portfolio = {
     },
     {
       title: "闲鱼显卡价格趋势分析看板",
-      meta: "个人项目 · 2024.04",
+      meta: "个人项目 · 2024.09",
       stack: "Python · pandas · ECharts",
       points: [
         "采集多月份显卡商品数据，清洗品牌、型号、价格等字段，统一商品命名口径。",
