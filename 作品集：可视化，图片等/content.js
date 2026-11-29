@@ -5,7 +5,7 @@
 const portfolio = {
   // ---------- 基本信息（改成你自己的） ----------
   name: "郭预奥",
-  shortName: "YOU",
+  shortName: "小郭",
   initials: "YOU",
   title: "求职意向：数据分析 / 数据采集实习生",
   summary: "Python 初学者，正在系统学习数据分析与网页采集。目前已完成显卡价格趋势、CSV 数据大屏、小红书笔记采集、多平台价格监控等多个练手项目，能够独立完成“采集 → 清洗 → 分析 → 可视化”的完整流程。希望找一份数据分析或数据采集方向的实习，把学到的东西用在真实业务里。",
@@ -17,8 +17,8 @@ const portfolio = {
   wechat: "wxid_pnlvpt35c6ci22",
 
   // ---------- 链接（没有就把引号里留空 ""） ----------
-  github: "https://github.com/your-name",
-  csdn: "https://blog.csdn.net/your-name",
+  github: "https://github.com/yu-ren12",
+  csdn: "https://blog.csdn.net/yu-ren12",
   gitee: "",
   resumeUrl: "",
 
