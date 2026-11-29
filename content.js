@@ -4,21 +4,21 @@
 // ============================================================
 const portfolio = {
   // ---------- 基本信息（改成你自己的） ----------
-  name: "你的名字",
-  shortName: "YOU",
+  name: "郭预奥",
+  shortName: "小郭",
   initials: "YOU",
-  title: "求职意向：数据分析 / 数据采集实习生",
+  title: "学习意向：数据分析 / 数据采集实习生",
   summary: "Python 初学者，正在系统学习数据分析与网页采集。目前已完成显卡价格趋势、CSV 数据大屏、小红书笔记采集、多平台价格监控等多个练手项目，能够独立完成“采集 → 清洗 → 分析 → 可视化”的完整流程。希望找一份数据分析或数据采集方向的实习，把学到的东西用在真实业务里。",
-  status: "寻找实习机会",
-  school: "XX 大学 · 数据科学与大数据技术（2023 级）",
-  location: "中国 · 你的城市",
-  email: "your_email@example.com",
-  phone: "138-0000-0000",
-  wechat: "your_wechat",
+  status: "寻找实战机会",
+  school: "华南理工大学 · 理工交叉（2026 级）",
+  location: "中国 · 广东",
+  email: "2505172450@qq.com",
+  phone: "19848701153",
+  wechat: "wxid_pnlvpt35c6ci22",
 
   // ---------- 链接（没有就把引号里留空 ""） ----------
-  github: "https://github.com/your-name",
-  csdn: "https://blog.csdn.net/your-name",
+  github: "https://github.com/yuren12",
+  csdn: "https://blog.csdn.net/yuren12",
   gitee: "",
   resumeUrl: "",
 
@@ -43,29 +43,26 @@ const portfolio = {
   // ---------- 教育背景 ----------
   education: [
     {
-      when: "2023.09 — 至今",
-      title: "XX 大学 · 数据科学与大数据技术（本科）",
-      desc: "主修课程：Python 程序设计、数据库原理、概率论与数理统计、数据结构。专业课平均分 85+，正在准备数据分析相关证书。",
+      when: "2026.06— 至今",
+      title: "华南理工大学 · 理工交叉（本科）",
+      desc: "自学课程：Python 程序设计、数据库原理、概率论与数理统计、数据结构。专业课平均分 85+，正在准备数据分析相关证书。",
     },
     {
-      when: "2024.03 — 2024.08",
+      when: "2026.06 — 至今",
       title: "Python 数据分析 · 系统课程（线上）",
       desc: "系统学习 Python 基础、爬虫、pandas 数据处理与 pyecharts 可视化，完成 6 个课后实战项目。",
     },
   ],
 
   // ---------- 证书与荣誉 ----------
-  honors: [
-    "计算机二级（Python）· 已通过",
-    "校级“数据采集与分析”实训 · 优秀学员",
-    "CSDN 技术博客 · 累计发布 10+ 篇学习笔记",
-  ],
+ 
+  
 
   // ---------- 项目经历（简历主体，3 条就够） ----------
   experiences: [
     {
       title: "多平台商品价格监控与自动提醒",
-      meta: "个人项目 · 2024.06 — 2024.07",
+      meta: "个人项目 · 2026.06 — 2026.08",
       stack: "Python · DrissionPage · XPath · 定时任务",
       points: [
         "用 DrissionPage 驱动浏览器绕过登录与动态渲染，抓取 3 个电商平台的商品价格与库存，单次采集 200+ 条。",
@@ -75,7 +72,7 @@ const portfolio = {
     },
     {
       title: "小红书笔记采集与页面还原",
-      meta: "课程实战 · 2024.05",
+      meta: "课程实战 · 2026.08",
       stack: "Python · requests · XPath",
       points: [
         "分析请求参数与分页规律，采集笔记标题、作者、点赞数与图片链接，共 300+ 条。",
@@ -85,7 +82,7 @@ const portfolio = {
     },
     {
       title: "闲鱼显卡价格趋势分析看板",
-      meta: "个人项目 · 2024.04",
+      meta: "个人项目 · 2026.09",
       stack: "Python · pandas · ECharts",
       points: [
         "采集多月份显卡商品数据，清洗品牌、型号、价格等字段，统一商品命名口径。",
